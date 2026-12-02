@@ -30,7 +30,7 @@
 | 原始目录 | `JS/01HtmlMarkupAndAttributes` |
 | 早期聚合仓库 | [`JS-Demo`](https://github.com/YuZhangWang/JS-Demo) |
 | 独立仓库 | [`WebHtmlMarkupAndAttributes`](https://github.com/YuZhangWang/WebHtmlMarkupAndAttributes) |
-| 配套博客 | [Html Markup And Attributes](https://yuzhang.wang/project-web-html-markup-and-attributes/) |
+| 配套博客 | [Html Markup And Attributes](https://yuzhang.wang/319-web-html-markup-and-attributes/) |
 
 ## 目录结构
 
@@ -135,7 +135,7 @@ py -3 -m http.server 8000
 
 ## 相关文章
 
-- 博客文章：[Html Markup And Attributes](https://yuzhang.wang/project-web-html-markup-and-attributes/)
+- 博客文章：[Html Markup And Attributes](https://yuzhang.wang/319-web-html-markup-and-attributes/)
 - GitHub 仓库：[WebHtmlMarkupAndAttributes](https://github.com/YuZhangWang/WebHtmlMarkupAndAttributes)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
